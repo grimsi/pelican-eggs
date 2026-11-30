@@ -9,4 +9,5 @@ List of eggs:
 | Game                                            | Credit (if applicable)                                                                                                       |
 |-------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------|
 | [Call of Duty 4X](cod4x)                        |                                                                                                                              |
+| [Mordhau LAN](mordhau-with-lan-emulator)        | [Mordhau LAN API Emulator](https://github.com/sebh974/Mordhau-LAN-API-Emulator)                                                |
 | [Titanfall 2 (Northstar)](titanfall2-northstar) | [zymsbgt](https://github.com/zymsbgt/Pterodactyl_Egg_Titanfall_2_Northstar), [Drakoor](https://github.com/Draakoor/codptero) |
